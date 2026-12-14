@@ -1,0 +1,293 @@
+# =============================================================================
+#  MY CONFERENCE DEADLINES — this is the ONLY file you need to edit.
+# =============================================================================
+#
+#  Each conference has some fixed info and a list of editions under "confs".
+#  To update for a new year, copy the last edition block, change the year and
+#  the dates, and commit. GitHub Pages republishes the site within a minute.
+#
+#  FIELD REFERENCE
+#  ---------------
+#  title        Short name shown on the card (e.g. "FPGA")
+#  description  Full name
+#  topics       List of topic names, e.g. [FPGA & Reconfigurable]. A new name
+#               creates a new topic filter automatically.
+#  confs        List of editions (any order; the site sorts them)
+#    year       Edition year
+#    link       Conference / call-for-papers URL
+#    date       Free text, e.g. "March 14-16, 2027"
+#    place      Free text, e.g. "Seaside, CA, USA"
+#    timezone   AoE | UTC | UTC+8 | UTC-7 ...   (default AoE)
+#    estimated  Optional. true = CFP not out yet, dates are a guess
+#               (shown greyed with a "~" badge; can be hidden in the UI)
+#    timeline   List of deadlines. Each entry:
+#      deadline           'YYYY-MM-DD HH:MM:SS'  (or 'YYYY-MM-DD' -> 23:59:59)
+#      abstract_deadline  Optional, same format
+#      comment            Optional, e.g. "Cycle 2" / "extended"
+#
+#  Quoting: always put dates in quotes. Titles with special characters like
+#  "&" or ":" are safest in quotes too.
+# =============================================================================
+
+site:
+  title: "Conference Deadlines"
+  subtitle: "FPGA, hardware & security venues I track"
+
+# Topics: just write any name in a conference's "topics:" list and it appears
+# as a filter automatically (with an automatic colour). A conference can have
+# several topics, e.g.  topics: [Security & Privacy, FPGA & Reconfigurable]
+# Optional: pick your own colour for a topic here (any CSS colour).
+topic_colors:
+  FPGA & Reconfigurable: "#0f766e"
+  Circuits & EDA:        "#7c3aed"
+  Security & Privacy:    "#b91c1c"
+
+conferences:
+
+  # ---------------------------------------------------------------------------
+  - title: FPGA
+    description: ACM/SIGDA International Symposium on Field-Programmable Gate Arrays
+    topics: [FPGA & Reconfigurable]
+    confs:
+      - year: 2027
+        link: https://www.isfpga.org/
+        date: March 14-16, 2027
+        place: Seaside, California, USA
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2026-10-01 23:59:59'
+            deadline: '2026-10-08 23:59:59'
+      - year: 2028
+        estimated: true
+        link: https://www.isfpga.org/
+        date: Feb/Mar 2028
+        place: California, USA
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2027-10-01 23:59:59'
+            deadline: '2027-10-08 23:59:59'
+            comment: Estimated from previous years
+
+  # ---------------------------------------------------------------------------
+  - title: RAW
+    description: Reconfigurable Architectures Workshop (at IEEE IPDPS)
+    topics: [FPGA & Reconfigurable]
+    confs:
+      - year: 2027
+        link: https://raw.necst.it/
+        date: June 1, 2027
+        place: Seattle, USA
+        timezone: AoE
+        timeline:
+          - deadline: '2027-01-29 23:59:59'
+
+  # ---------------------------------------------------------------------------
+  - title: FPL
+    description: International Conference on Field-Programmable Logic and Applications
+    topics: [FPGA & Reconfigurable]
+    confs:
+      - year: 2026
+        link: https://2026.fpl.org/
+        date: September 7-11, 2026
+        place: Ghent, Belgium
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2026-03-27 23:59:59'
+            deadline: '2026-04-03 23:59:59'
+            comment: Extended
+      - year: 2027
+        estimated: true
+        link: https://fpl.org/
+        date: September 2027
+        place: TBA
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2027-03-19 23:59:59'
+            deadline: '2027-03-26 23:59:59'
+            comment: Estimated from previous years
+
+  # ---------------------------------------------------------------------------
+  - title: FPT
+    description: International Conference on Field-Programmable Technology
+    topics: [FPGA & Reconfigurable]
+    confs:
+      - year: 2026
+        link: https://fpt2026.uark.edu/
+        date: December 7-10, 2026
+        place: Honolulu, Hawaii, USA
+        timezone: AoE
+        timeline:
+          - deadline: '2026-06-12 23:59:59'
+      - year: 2027
+        estimated: true
+        link: https://fpt2026.uark.edu/
+        date: December 2027
+        place: TBA
+        timezone: AoE
+        timeline:
+          - deadline: '2027-06-11 23:59:59'
+            comment: Estimated from previous years
+
+  # ---------------------------------------------------------------------------
+  - title: ISCAS
+    description: IEEE International Symposium on Circuits and Systems
+    topics: [Circuits & EDA]
+    confs:
+      - year: 2027
+        link: https://2027.ieee-iscas.org/
+        date: June 6-9, 2027
+        place: Bordeaux, France
+        timezone: AoE
+        timeline:
+          - deadline: '2026-10-13 23:59:59'
+            comment: Regular & special-session papers
+      - year: 2028
+        estimated: true
+        link: https://www.ieee-cas.org/
+        date: May/June 2028
+        place: TBA
+        timezone: AoE
+        timeline:
+          - deadline: '2027-10-12 23:59:59'
+            comment: Estimated from previous years
+
+  # ---------------------------------------------------------------------------
+  - title: DATE
+    description: Design, Automation and Test in Europe
+    topics: [Circuits & EDA]
+    confs:
+      - year: 2027
+        link: https://www.date-conference.com/
+        date: March 22-24, 2027
+        place: Dresden, Germany
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2026-09-13 23:59:59'
+            deadline: '2026-09-20 23:59:59'
+      - year: 2028
+        estimated: true
+        link: https://www.date-conference.com/
+        date: March/April 2028
+        place: TBA
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2027-09-12 23:59:59'
+            deadline: '2027-09-19 23:59:59'
+            comment: Estimated from previous years
+
+  # ---------------------------------------------------------------------------
+  - title: DASIP
+    description: Workshop on Design and Architectures for Signal and Image Processing (at HiPEAC)
+    topics: [Circuits & EDA]
+    confs:
+      - year: 2027
+        link: https://dasip-2027.github.io/
+        date: January 19-20, 2027
+        place: Glasgow, Scotland, UK
+        timezone: AoE
+        timeline:
+          - deadline: '2026-08-25 23:59:59'
+            comment: Preliminary cycle
+          - deadline: '2026-10-27 23:59:59'
+            comment: Main cycle
+      - year: 2028
+        estimated: true
+        link: https://www.hipeac.net/
+        date: January 2028
+        place: TBA (with HiPEAC)
+        timezone: AoE
+        timeline:
+          - deadline: '2027-10-26 23:59:59'
+            comment: Estimated from previous years
+
+  # ---------------------------------------------------------------------------
+  - title: USENIX Security
+    description: USENIX Security Symposium
+    topics: [Security & Privacy]
+    confs:
+      - year: 2027
+        link: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+        date: August 11-13, 2027
+        place: Denver, CO, USA
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2026-08-18 23:59:59'
+            deadline: '2026-08-25 23:59:59'
+            comment: Cycle 1
+          - abstract_deadline: '2027-01-19 23:59:59'
+            deadline: '2027-01-26 23:59:59'
+            comment: Cycle 2 (registration is mandatory)
+
+  # ---------------------------------------------------------------------------
+  - title: ACM CCS
+    description: ACM Conference on Computer and Communications Security
+    topics: [Security & Privacy]
+    confs:
+      - year: 2027
+        estimated: true
+        link: https://www.sigsac.org/ccs.html
+        date: October 11-15, 2027
+        place: Atlanta, GA, USA
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2027-01-11 23:59:59'
+            deadline: '2027-01-15 23:59:59'
+            comment: Cycle 1 — from draft CFP, verify when official
+          - abstract_deadline: '2027-04-12 23:59:59'
+            deadline: '2027-04-19 23:59:59'
+            comment: Cycle 2 — from draft CFP, verify when official
+
+  # ---------------------------------------------------------------------------
+  - title: IEEE S&P
+    description: IEEE Symposium on Security and Privacy ("Oakland")
+    topics: [Security & Privacy]
+    confs:
+      - year: 2027
+        link: https://sp2027.ieee-security.org/cfpapers.html
+        date: May 17-20, 2027
+        place: Montreal, Canada
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2026-06-04 23:59:59'
+            deadline: '2026-06-11 23:59:59'
+            comment: Cycle 1
+          - abstract_deadline: '2026-11-10 23:59:59'
+            deadline: '2026-11-17 23:59:59'
+            comment: Cycle 2
+      - year: 2028
+        estimated: true
+        link: https://www.ieee-security.org/
+        date: May 2028
+        place: TBA
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2027-06-03 23:59:59'
+            deadline: '2027-06-10 23:59:59'
+            comment: Cycle 1 — estimated
+          - abstract_deadline: '2027-11-09 23:59:59'
+            deadline: '2027-11-16 23:59:59'
+            comment: Cycle 2 — estimated
+
+  # ---------------------------------------------------------------------------
+  - title: IEEE EuroS&P
+    description: IEEE European Symposium on Security and Privacy
+    topics: [Security & Privacy]
+    confs:
+      - year: 2027
+        link: https://eurosp2027.ieee-security.org/
+        date: July 5-9, 2027
+        place: Madrid, Spain
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2026-11-25 23:59:59'
+            deadline: '2026-12-02 23:59:59'
+      - year: 2028
+        estimated: true
+        link: https://www.ieee-security.org/
+        date: Summer 2028
+        place: TBA
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2027-11-24 23:59:59'
+            deadline: '2027-12-01 23:59:59'
+            comment: Estimated from previous years

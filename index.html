@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conference Deadlines</title>
+  <meta name="description" content="Countdowns to the submission deadlines of the conferences I track.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='17' r='12' fill='none' stroke='%230f766e' stroke-width='3'/><path d='M16 10v7l5 3' stroke='%230f766e' stroke-width='3' fill='none' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="brand">
+        <h1 id="site-title">Conference Deadlines</h1>
+        <p id="site-subtitle" class="muted"></p>
+      </div>
+      <div class="now">
+        <div id="clock">—</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="controls wrap" aria-label="Filters">
+    <div class="row">
+      <input id="search" type="search" placeholder="Search conferences, places…" autocomplete="off">
+      <button id="ics-all" class="btn" title="Download every visible upcoming deadline as a calendar file">
+        Export .ics
+      </button>
+    </div>
+    <div class="row chips" id="cat-chips"></div>
+    <div class="row toggles">
+      <label><input type="checkbox" id="opt-starred"> Starred only</label>
+      <label><input type="checkbox" id="opt-estimated" checked> Show estimated dates</label>
+      <label><input type="checkbox" id="opt-past" checked> Show past deadlines</label>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <div id="notice" class="notice" hidden></div>
+    <div id="upcoming" class="list"></div>
+    <details id="past-wrap" class="past" hidden>
+      <summary>Past deadlines <span id="past-count" class="muted"></span></summary>
+      <div id="past" class="list"></div>
+    </details>
+  </main>
+
+  <footer class="wrap muted small">
+    Deadlines change — always check the official call for papers.
+    Times are shown in your local timezone. Edit <code>data/conferences.yml</code> to update.
+  </footer>
+
+  <template id="card-tpl">
+    <article class="card">
+      <div class="info">
+        <div class="titleline">
+          <button class="star" aria-label="Star this conference" title="Star">☆</button>
+          <a class="name" target="_blank" rel="noopener"></a>
+          <span class="year"></span>
+          <span class="badges"></span>
+        </div>
+        <div class="desc muted"></div>
+        <div class="meta small"></div>
+        <ul class="timeline small"></ul>
+      </div>
+      <div class="count">
+        <div class="cd mono"></div>
+        <div class="cd-label small muted"></div>
+      </div>
+    </article>
+  </template>
+
+  <script src="assets/vendor/js-yaml.min.js"></script>
+  <script src="assets/validate.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
