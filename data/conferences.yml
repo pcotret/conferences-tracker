@@ -98,15 +98,15 @@ conferences:
             deadline: '2026-04-03 23:59:59'
             comment: Extended
       - year: 2027
-        estimated: true
         link: https://fpl.org/
-        date: September 2027
-        place: TBA
+        date: "Aug 30 - Sep 3, 2027"
+        place: Lyon, France 
         timezone: AoE
         timeline:
-          - abstract_deadline: '2027-03-19 23:59:59'
-            deadline: '2027-03-26 23:59:59'
-            comment: Estimated from previous years
+          - deadline: '2027-01-24 23:59:59'
+            comment: Submission deadline - Journal track
+          - deadline: '2027-04-18 23:59:59'
+            comment: Revised version submission deadline - Journal track
 
   # ---------------------------------------------------------------------------
   - title: FPT
@@ -598,6 +598,14 @@ conferences:
         timeline:
           - abstract_deadline: '2026-01-11 23:59:59'
             deadline: '2026-01-18 23:59:59'
+      - year: 2027
+        link: https://arcs-conference.org/
+        date: "March 9-11, 2027"
+        place: "Magdeburg, Germany"
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2026-12-14 23:59:59'
+            deadline: '2026-12-21 23:59:59'
 
   # ---------------------------------------------------------------------------
   - title: "ASPDAC"
@@ -621,7 +629,7 @@ conferences:
     confs:
       - year: 2027
         link: https://conf.researchr.org/home/hpca-2027
-        date: "Jan 30 – Feb 3, 2027"
+        date: "Jan 30 - Feb 3, 2027"
         place: "Salt Lake City, Utah"
         timezone: AoE
         timeline:
