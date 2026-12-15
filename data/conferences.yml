@@ -43,7 +43,6 @@ topic_colors:
   Security & Privacy:    "#b91c1c"
   Hardware Security:     "#c2410c"
   Computer Architecture: "#1d4ed8"
-  VMs & Languages:       "#4d7c0f"
 
 conferences:
 
@@ -350,6 +349,13 @@ conferences:
         timezone: AoE
         timeline:
           - deadline: '2026-02-07 23:59:59'
+      - year: 2027
+        link: https://systex-workshop.github.io/2027/index.html
+        date: "Jul 05, 2027"
+        place: Madrid, Spain
+        timezone: AoE
+        timeline:
+          - deadline: '2027-02-23 23:59:59'
 
   # ---------------------------------------------------------------------------
   - title: "CASCADE"
@@ -812,85 +818,6 @@ conferences:
             comment: "Cycle 3"
           - deadline: '2027-04-15 23:59:59'
             comment: "Cycle 4"
-
-  # ---------------------------------------------------------------------------
-  - title: "DLS"
-    description: "Dynamic Languages Symposium"
-    topics: [VMs & Languages]
-    confs:
-      - year: 2023
-        link: https://dynamic-languages-symposium.org/index.html
-        date: "October 22-27, 2023"
-        place: "Cascais, Portugal"
-        timezone: AoE
-        timeline:
-          - deadline: '2023-07-26 23:59:59'
-
-  # ---------------------------------------------------------------------------
-  - title: "VMIL"
-    description: "Workshop on Virtual Machines and Language Implementations"
-    topics: [VMs & Languages]
-    confs:
-      - year: 2026
-        link: https://conf.researchr.org/home/splash-issta-2026/vmil-2026
-        date: "October 3-9, 2026"
-        place: "Oakland, United States"
-        timezone: AoE
-        timeline:
-          - deadline: '2026-08-14 23:59:59'
-
-  # ---------------------------------------------------------------------------
-  - title: "PLDI"
-    description: "48th ACM SIGPLAN Conference on Programming Language Design and Implementation"
-    topics: [VMs & Languages]
-    confs:
-      - year: 2027
-        link: https://pldi27.sigplan.org/
-        date: "June 05-11, 2027"
-        place: "Atlanta, USA"
-        timezone: AoE
-        timeline:
-          - deadline: '2026-11-12 23:59:59'
-
-  # ---------------------------------------------------------------------------
-  - title: "VEE"
-    description: "18th ACM SIGPLAN/SIGOPS International Conference on Virtual Execution Environments"
-    topics: [VMs & Languages]
-    confs:
-      - year: 2022
-        link: https://conf.researchr.org/home/vee-2022
-        date: "March 1, 2022"
-        place: "Online"
-        timezone: AoE
-        timeline:
-          - deadline: '2021-12-03 23:59:59'
-
-  # ---------------------------------------------------------------------------
-  - title: "MPLR"
-    description: "Managed Programming Languages and Runtimes"
-    topics: [VMs & Languages]
-    confs:
-      - year: 2026
-        link: https://2026.ecoop.org/home/mplr-2026
-        date: "June 30, 2026"
-        place: "Brussels, Belgium"
-        timezone: AoE
-        timeline:
-          - deadline: '2026-03-13 23:59:59'
-
-  # ---------------------------------------------------------------------------
-  - title: "GPCE"
-    description: "International Conference on Generative Programming Concepts & Experiences"
-    topics: [VMs & Languages]
-    confs:
-      - year: 2024
-        link: https://2024.splashcon.org/home/gpce-2024
-        date: "October 20-25, 2024"
-        place: "Pasadena, USA"
-        timezone: AoE
-        timeline:
-          - abstract_deadline: '2024-06-11 23:59:59'
-            deadline: '2024-06-18 23:59:59'
 
   # ---------------------------------------------------------------------------
   - title: "ReCoSoC"
