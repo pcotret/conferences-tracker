@@ -490,6 +490,14 @@ conferences:
         timezone: AoE
         timeline:
           - deadline: '2026-04-15 23:59:59'
+      - year: 2026
+        link: https://dsd-seaa.com/dsd2027/
+        date: "September 01-03, 2027"
+        place: "Graz, Austria"
+        timezone: AoE
+        timeline:
+          - abstract_deadline: '2027-05-05 23:59:59'
+            deadline: '2027-12-05 23:59:59'
 
   # ---------------------------------------------------------------------------
   - title: "NewCAS"
